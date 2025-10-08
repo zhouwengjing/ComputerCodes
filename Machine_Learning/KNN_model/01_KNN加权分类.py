@@ -26,4 +26,4 @@ weight /= sum(weight)
 print(weight)
 
 pre = -1 if sum([1 / i[0] * i[1] for i in listDistance[: K]]) < 0 else 1
-print(pre) d
+print(pre)
